@@ -1,0 +1,28 @@
+﻿# Microsoft Store Partner Center & WinGet Submission Manifest
+PackageIdentifier: ViditoCorp.ViditoStudio
+PackageVersion: 1.0.0
+PackageLocale: vi-VN
+Publisher: Vidito Studio
+PublisherUrl: https://chuongminh.com
+PackageName: Vidito
+License: Proprietary
+ShortDescription: Vidito Professional AI & Motion Video Editor
+Tags:
+  - video-editor
+  - ai-video
+  - motion-graphics
+  - vietsub
+  - color-grading
+Installers:
+  - Architecture: x64
+    InstallerType: nullsoft
+    Scope: user
+    InstallerUrl: https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe
+    InstallerSha256: 3B6EA3B2461BB1F471DF8512859BCB099326D6FD689EEE31F5E44D01BD02D602
+  - Architecture: x64
+    InstallerType: wix
+    Scope: machine
+    InstallerUrl: https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi
+    InstallerSha256: 8F628FB62C3382C9AE387BF14738D52B871FF3B0E2BF2B7570B3D65BA2E14E97
+ManifestType: singleton
+ManifestVersion: 1.6.0
