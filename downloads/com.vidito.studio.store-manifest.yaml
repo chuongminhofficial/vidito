@@ -18,11 +18,11 @@ Installers:
     InstallerType: nullsoft
     Scope: user
     InstallerUrl: https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe
-    InstallerSha256: 23126623AE51BA9C7B9BF5A5F39C59632B21A4B41E9D45C255F1EF85CE556A3B
+    InstallerSha256: 1E0CFDA8F3BE1A2020336D87AD7CB1BA2D13B238808CA0496A24A8F54C868196
   - Architecture: x64
     InstallerType: wix
     Scope: machine
     InstallerUrl: https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi
-    InstallerSha256: 4ADCE1A77F1F86FF31709D61952ABD1E707558B526C3689B02CDB8C97F1EAA64
+    InstallerSha256: 1FD96047C1163F38BEDB0D79B11695FD5BBD6747103AEFF7642225CFC6F2D39B
 ManifestType: singleton
 ManifestVersion: 1.6.0
