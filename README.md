@@ -5,16 +5,16 @@
 <h1 align="center">Vidito Studio 1.0.0</h1>
 
 <p align="center">
-  <strong>Studio Làm Phim &amp; Dựng Video AI Toàn Diện (5 Phòng Sản Xuất Chuyên Biệt · 2D / 2.5D / Three.js 3D · Pro NLE) cho Windows 10/11 (x64)</strong><br>
-  Bố cục rộng rãi có thanh kéo tùy biến vùng làm việc, hội tụ quy trình <strong>Tiền kỳ Kịch bản &amp; Storyboard</strong>, <strong>Bàn dựng Phim NLE Đa Giờ (tới 24h+)</strong>, <strong>Ống kính Điện ảnh 16mm–85mm</strong>, <strong>Bàn chỉnh màu 3 Bánh xe DaVinci</strong>, <strong>Phòng thu Âm Foley 4-Bus</strong> và <strong>Ví Credit Thực Tế CMSSO</strong>.
+  <strong>Studio Làm Phim &amp; Dựng Video AI Tinh Gọn (5 Phòng Sản Xuất · Thanh 6 Chuyên Mục · 2D / 2.5D / Three.js 3D · Pro NLE 60fps) cho Windows 10/11 (x64)</strong><br>
+  Bố cục tinh gọn không chồng chéo với thanh 6 chuyên mục độc lập, 5 lớp Timeline hiển thị trọn vẹn đồng thời, <strong>Nhập/Xuất Phụ đề .SRT/.VTT</strong>, <strong>Kho Tệp Media Bin &amp; Sóng âm thực</strong>, <strong>Ống kính Điện ảnh 16mm–85mm</strong>, <strong>Bàn chỉnh màu 3 Bánh xe 60fps</strong> và <strong>Ví Credit Thực Tế CMSSO</strong>.
 </p>
 
 <p align="center">
   <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe"><strong>⬇ Tải Bản Cài Đặt Chuẩn (.EXE · 3.98 MB)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi"><strong>⬇ Gói Doanh Nghiệp (.MSI · 4.67 MB)</strong></a>
+  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi"><strong>⬇ Gói Doanh Nghiệp (.MSI · 4.68 MB)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe"><strong>⬇ Bản Chạy Ngay (Portable · 7.06 MB)</strong></a>
+  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe"><strong>⬇ Bản Chạy Ngay (Portable · 7.07 MB)</strong></a>
 </p>
 
 ---
@@ -25,9 +25,9 @@ Toàn bộ các tệp thực thi bên dưới đều đã được ký số **SH
 
 | Gói cài đặt (Windows 10/11 x64) | Dung lượng | Link Tải Raw Trực Tiếp | Mã kiểm tra SHA-256 |
 | :--- | :---: | :--- | :--- |
-| **NSIS Setup Installer** *(Khuyên dùng)* | $SetupMB | [Vidito_1.0.0_x64-setup.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe) | `34285931b36a1a09e45857aa868c0e44f48ca5491ec1f152a556bdaedf99d01d` |
-| **Windows MSI Package** *(Triển khai IT/GPO)* | $MsiMB | [Vidito_1.0.0_x64_en-US.msi](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi) | `5a58d82f231e7a8e66f1067a75c8e14ca9f32b1e70b93b0d012c5cd59ce140b3` |
-| **Standalone Portable** *(Không cần cài đặt)* | $PortableMB | [Vidito_1.0.0_x64_Portable.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe) | `eee3a37bd1324d42ec230b8ab116392b7114e9fec6cff7245ee064d2383a678f` |
+| **NSIS Setup Installer** *(Khuyên dùng)* | $SetupMB | [Vidito_1.0.0_x64-setup.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe) | `fcac4507beeee65f62bbecec3a19153538f70bc9ee619c1818b37379de227068` |
+| **Windows MSI Package** *(Triển khai IT/GPO)* | $MsiMB | [Vidito_1.0.0_x64_en-US.msi](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi) | `662e336ae6b0b39c7a63bd67d47576588f7fae1b19f4e13c51bc0a08d31b6013` |
+| **Standalone Portable** *(Không cần cài đặt)* | $PortableMB | [Vidito_1.0.0_x64_Portable.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe) | `abc3763f3fb6163d306e630a649b113b7bf78eed86f2f82546521ebbb423dbc4` |
 | **Chứng chỉ Công khai X.509** *(Store Root CER)* | ~1 KB | [ViditoStoreCodeSign.cer](https://github.com/chuongminhofficial/vidito/raw/main/downloads/ViditoStoreCodeSign.cer) | [Xem báo cáo chữ ký số](downloads/SIGNATURE-REPORT.md) |
 | **Manifest Tự động Cập nhật** *(Tauri Updater)* | JSON | [latest.json](https://github.com/chuongminhofficial/vidito/raw/main/downloads/latest.json) | Ký số Ed25519 |
 
