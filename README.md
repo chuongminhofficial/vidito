@@ -25,9 +25,9 @@ Toàn bộ các tệp thực thi bên dưới đều đã được ký số **SH
 
 | Gói cài đặt (Windows 10/11 x64) | Dung lượng | Link Tải Raw Trực Tiếp | Mã kiểm tra SHA-256 |
 | :--- | :---: | :--- | :--- |
-| **NSIS Setup Installer** *(Khuyên dùng)* | $SetupMB | [Vidito_1.0.0_x64-setup.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe) | `3b6ea3b2461bb1f471df8512859bcb099326d6fd689eee31f5e44d01bd02d602` |
-| **Windows MSI Package** *(Triển khai IT/GPO)* | $MsiMB | [Vidito_1.0.0_x64_en-US.msi](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi) | `8f628fb62c3382c9ae387bf14738d52b871ff3b0e2bf2b7570b3d65ba2e14e97` |
-| **Standalone Portable** *(Không cần cài đặt)* | $PortableMB | [Vidito_1.0.0_x64_Portable.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe) | `3ec1ca0c2ba712ac9501139a3539565d243b68a5a08c71433980f60ec52c0e78` |
+| **NSIS Setup Installer** *(Khuyên dùng)* | $SetupMB | [Vidito_1.0.0_x64-setup.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe`) | `23126623ae51ba9c7b9bf5a5f39c59632b21a4b41e9d45c255f1ef85ce556a3b` |
+| **Windows MSI Package** *(Triển khai IT/GPO)* | $MsiMB | [Vidito_1.0.0_x64_en-US.msi](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi`) | `4adce1a77f1f86ff31709d61952abd1e707558b526c3689b02cdb8c97f1eaa64` |
+| **Standalone Portable** *(Không cần cài đặt)* | $PortableMB | [Vidito_1.0.0_x64_Portable.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe`) | `a7521efa08cfd98f15e2b6f9f01e562ed010b809fdf1586356286eb372b9b2a9` |
 | **Chứng chỉ Công khai X.509** *(Store Root CER)* | ~1 KB | [ViditoStoreCodeSign.cer](https://github.com/chuongminhofficial/vidito/raw/main/downloads/ViditoStoreCodeSign.cer) | [Xem báo cáo chữ ký số](downloads/SIGNATURE-REPORT.md) |
 | **Manifest Tự động Cập nhật** *(Tauri Updater)* | JSON | [latest.json](https://github.com/chuongminhofficial/vidito/raw/main/downloads/latest.json) | Ký số Ed25519 |
 
@@ -68,3 +68,4 @@ Invoke-WebRequest -Uri "https://github.com/chuongminhofficial/vidito/raw/main/do
 - **Hệ điều hành:** Windows 10 (1809+) / Windows 11 (64-bit, WebView2 tích hợp sẵn).
 - **Kiến trúc Nhân:** Rust + Tauri v2 Native (nhẹ chỉ ~4 MB bộ cài, khởi động tức thì, bảo mật Capabilities ACL tối thiểu).
 - **Cổng API Bản quyền &amp; Cloud:** https://api.l.lc/vidito (xác thực chứng chỉ ngoại tuyến Ed25519 gắn phần cứng HWID).
+
