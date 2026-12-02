@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe"><strong>⬇ Tải Bản Cài Đặt Chuẩn (.EXE · 11.11 MB)</strong></a>
+  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe"><strong>⬇ Tải Bản Cài Đặt Chuẩn (.EXE · 11.23 MB)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi"><strong>⬇ Gói Doanh Nghiệp (.MSI · 11.71 MB)</strong></a>
+  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi"><strong>⬇ Gói Doanh Nghiệp (.MSI · 11.95 MB)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe"><strong>⬇ Bản Chạy Ngay (Portable · 14.10 MB)</strong></a>
+  <a href="https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe"><strong>⬇ Bản Chạy Ngay (Portable · 14.41 MB)</strong></a>
 </p>
 
 ---
@@ -25,9 +25,9 @@ Toàn bộ các tệp thực thi bên dưới đều đã được ký số **SH
 
 | Gói cài đặt (Windows 10/11 x64) | Dung lượng | Link Tải Raw Trực Tiếp | Mã kiểm tra SHA-256 |
 | :--- | :---: | :--- | :--- |
-| **NSIS Setup Installer** *(Khuyên dùng)* | $SetupMB | [Vidito_1.0.0_x64-setup.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe) | `6c31c77c6a37e4da2e3f80ba605f396c3dea085cf66d1772dbae47754906da00` |
-| **Windows MSI Package** *(Triển khai IT/GPO)* | $MsiMB | [Vidito_1.0.0_x64_en-US.msi](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi) | `25cf3f988bd7953e1870a59f230c2fa9249d67d1927b0b71c4844347f067f363` |
-| **Standalone Portable** *(Không cần cài đặt)* | $PortableMB | [Vidito_1.0.0_x64_Portable.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe) | `e777e493417741b122f0912931192a5f2f34f2455d9cec44c4059a84c653d481` |
+| **NSIS Setup Installer** *(Khuyên dùng)* | $SetupMB | [Vidito_1.0.0_x64-setup.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64-setup.exe) | `07baa7244b4ea747b7bb723cb21587438ca4aea78b2ddfe692bcacda373d1473` |
+| **Windows MSI Package** *(Triển khai IT/GPO)* | $MsiMB | [Vidito_1.0.0_x64_en-US.msi](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_en-US.msi) | `a771f63e51bb02d8aa1289fcdbe03e530629fbad4a6347a79a91f9c852b4a14b` |
+| **Standalone Portable** *(Không cần cài đặt)* | $PortableMB | [Vidito_1.0.0_x64_Portable.exe](https://github.com/chuongminhofficial/vidito/raw/main/downloads/Vidito_1.0.0_x64_Portable.exe) | `91d78cf9e8036176e3592c16eb20c6ca39ebfb6e8d275a0e233ded4c88af931b` |
 | **Chứng chỉ Công khai X.509** *(Store Root CER)* | ~1 KB | [ViditoStoreCodeSign.cer](https://github.com/chuongminhofficial/vidito/raw/main/downloads/ViditoStoreCodeSign.cer) | [Xem báo cáo chữ ký số](downloads/SIGNATURE-REPORT.md) |
 | **Manifest Tự động Cập nhật** *(Tauri Updater)* | JSON | [latest.json](https://github.com/chuongminhofficial/vidito/raw/main/downloads/latest.json) | Ký số Ed25519 |
 
